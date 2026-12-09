@@ -152,7 +152,7 @@ display: inline-block;
     border-radius: 20px;
     padding:15px;
     /* auto centers it horizentally */
-    margin:20 auto;
+    margin:20px auto;
 }
 .credits{ 
     color:rgb(161, 199, 221);
