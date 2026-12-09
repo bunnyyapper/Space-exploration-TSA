@@ -149,6 +149,7 @@ display: inline-block;
     background-color: rgba(204, 236, 249, 0.643);
     margin:20px;
     text-align: center;
+    width:80%;
 }
 .credits{ 
     color:rgb(161, 199, 221);
