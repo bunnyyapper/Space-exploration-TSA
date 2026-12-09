@@ -146,6 +146,8 @@ display: inline-block;
 }
 .work-log{
     background-color: rgb(204, 236, 249);
+    margin:10px;
+    
 }
 .credits{ 
     color:rgb(161, 199, 221);
