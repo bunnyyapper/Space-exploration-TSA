@@ -150,6 +150,8 @@ display: inline-block;
     margin:20px;
     text-align: center;
     width:80%;
+    border-radius: 20px;
+     padding:15px;
 }
 .credits{ 
     color:rgb(161, 199, 221);
