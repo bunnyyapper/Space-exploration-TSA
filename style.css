@@ -366,6 +366,8 @@ ol > h3{
 #big-moon-bg{
     width:100%;
     height:300px;
+    /*cuts off axess and keeps orginal proportions*/
+    object-fit: cover;
 
 }
 
