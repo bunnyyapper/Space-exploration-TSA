@@ -144,7 +144,9 @@ display: inline-block;
     margin-top:15px;
     gap:30px;
 }
-
+.work-log{
+    background-color: rgb(204, 236, 249);
+}
 .credits{ 
     color:rgb(161, 199, 221);
     text-align:left;
