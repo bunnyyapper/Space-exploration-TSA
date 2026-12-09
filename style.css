@@ -145,6 +145,7 @@ display: inline-block;
     gap:30px;
 }
 .work-log{
+    color:rgb(112, 174, 185);
     background-color: rgb(204, 236, 249);
     margin:10px;
     text-align: center;
