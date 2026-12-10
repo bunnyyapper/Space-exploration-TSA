@@ -369,7 +369,6 @@ ol > h3{
     /*cuts off axess and keeps orginal proportions*/
     background-size: cover;
     background-position: center;
-    
     background-image:url("moon-closeup.png");
 
 }
