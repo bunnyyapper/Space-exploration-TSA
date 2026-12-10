@@ -384,6 +384,8 @@ ol > h3{
   position:absolute;
   bottom: 25px;
   left:20px;
+  margin:0;
+
 
 }
 #big-moon-bg > p{
@@ -392,4 +394,6 @@ ol > h3{
       position:absolute;
     bottom: 2px;
   left:20px;
+  margin:0;
+  padding:0;
 }
