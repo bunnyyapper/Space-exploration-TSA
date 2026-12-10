@@ -264,17 +264,7 @@ display: inline-block;
     }
 }
         
-.nasa-moon{
-    border: 6px solid transparent;
-    background: linear-gradient(to right, rgb(173, 177, 223), rgb(82, 90, 143)) border-box; /* strecthes background to the very edge of element */
-    width:40%;
-    height:30%;
-    border-radius: 94px;
-    position:absolute;
-    left:70px;
-    bottom:30px;
-    
-}
+
 .moon-temp{
     font-size: 47px;
     margin-top: 75px;
@@ -384,6 +374,17 @@ ol > h3{
   margin:0;
 
 
+}
+.nasa-moon{
+    border: 6px solid transparent;
+    background: linear-gradient(to right, rgb(173, 177, 223), rgb(82, 90, 143)) border-box; /* strecthes background to the very edge of element */
+    width:40%;
+    height:30%;
+    border-radius: 94px;
+    position:absolute;
+    left:70px;
+    bottom:30px;
+    
 }
 #big-moon-bg > p{
     color: rgb(237, 236, 236);
