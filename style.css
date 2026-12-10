@@ -380,8 +380,8 @@ ol > h3{
 .nasa-moon{
     border: 6px solid transparent;
     background: linear-gradient(to right, rgb(173, 177, 223), rgb(82, 90, 143)) border-box; /* strecthes background to the very edge of element */
-    width:40%;
-    height:30%;
+    width:40vw;
+    height:30vh;
     border-radius: 94px;
     position:absolute;
     left:70px;
