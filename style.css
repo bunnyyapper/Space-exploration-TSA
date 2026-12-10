@@ -368,6 +368,7 @@ ol > h3{
     height:40%;
     /*cuts off axess and keeps orginal proportions*/
     object-fit: cover;
+    background-image:url("moon-closeup.png");
 
 }
 
