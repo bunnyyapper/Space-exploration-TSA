@@ -378,12 +378,12 @@ ol > h3{
 }
 #big-moon-bg > h1{
     color:rgb(206, 241, 255);
-     font-size: 54px;
+     font-size: 60px;
     font-family: "Rouge Script", cursive;
   font-weight: 400;
   font-style: normal;
   position:absolute;
-  bottom: 27px;
+  bottom: 34px;
   left:20px;
   margin:0;
 
@@ -391,9 +391,9 @@ ol > h3{
 }
 #big-moon-bg > p{
     color: rgb(237, 236, 236);
-    size:17px;
+    size:21px;
       position:absolute;
-    bottom: 7px;
+    bottom: 12px;
   left:20px;
   margin:0;
   padding:0;
