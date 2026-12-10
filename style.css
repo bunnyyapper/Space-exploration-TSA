@@ -367,7 +367,7 @@ ol > h3{
 }
 #big-moon-bg{
     width:100%;
-    height:30vh;
+    height:40vh;
     /*cuts off excess and keeps orginal proportions*/
     background-size: cover;
     background-position: center;
