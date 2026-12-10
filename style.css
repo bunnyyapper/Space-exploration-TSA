@@ -384,5 +384,7 @@ ol > h3{
   position:absolute;
   bottom: 5px;
   left:20px;
+  margin:0;
+  padding:0;
 }
 
