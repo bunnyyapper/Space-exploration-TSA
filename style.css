@@ -372,10 +372,16 @@ ol > h3{
     background-size: cover;
     background-position: center;
     background-image:url("moon-closeup.png");
+  position:relative;
+}
+#big-moon-bg > p{
     color:rgb(206, 241, 255);
      font-size: 50px;
     font-family: "Rouge Script", cursive;
   font-weight: 400;
   font-style: normal;
+  position:absolute;
+  bottom: 25px;
+  left:30px;
 }
 
