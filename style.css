@@ -354,7 +354,7 @@ ol > h3{
 }
 
 #big-moon-bg{
-    width:100vh;
+    width:100%;
     /* based on viewpoint cause the body parent doesn't have a hieght*/
     height:53vh;
     /*cuts off excess and keeps orginal proportions*/
