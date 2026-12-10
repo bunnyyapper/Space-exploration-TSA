@@ -320,6 +320,7 @@ display: inline-block;
   font-size:15px;
   color:rgb(202, 237, 255);
   text-shadow: 4px 5px 5px rgba(133, 122, 174, 0.843);
+  margin-bottom:0;
 
 }
 ol > h3{
