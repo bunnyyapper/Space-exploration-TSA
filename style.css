@@ -383,11 +383,11 @@ ol > h3{
     border: 6px solid transparent;
     background: linear-gradient(to right, rgb(173, 177, 223), rgb(82, 90, 143)) border-box; /* strecthes background to the very edge of element */
     width:31vw;
-    height:35vh;
+    height:33vh;
     border-radius: 94px;
     position:absolute;
-    left:70%;
-    top:60%;
+    left:60%;
+    top:10%;
     
 }
 #big-moon-bg > p{
