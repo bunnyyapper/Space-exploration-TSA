@@ -282,12 +282,6 @@ display: inline-block;
     
 }
 
-.star-list  li{
-    text-decoration: underline;
-    text-decoration-skip-ink: none;
-      text-decoration-color:  rgb(225, 242, 243);
-
-}
 .moon-stats{
     font-size: 21px;
     font-family: sans-serif;
