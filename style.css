@@ -379,14 +379,15 @@ ol > h3{
 
 }
 .nasa-moon{
+    /*transparent border*/
     border: 6px solid transparent;
     background: linear-gradient(to right, rgb(173, 177, 223), rgb(82, 90, 143)) border-box; /* strecthes background to the very edge of element */
     width:35vw;
     height:35vh;
     border-radius: 94px;
     position:absolute;
-    left:900px;
-    bottom:80px;
+    left:70%;
+    top:60%;
     
 }
 #big-moon-bg > p{
