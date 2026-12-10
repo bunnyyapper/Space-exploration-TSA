@@ -382,11 +382,14 @@ ol > h3{
   font-weight: 400;
   font-style: normal;
   position:absolute;
-  bottom: 5px;
+  bottom: 30px;
   left:20px;
 
 }
 #big-moon-bg > p{
     color: rgb(203, 207, 210);
     size:10px;
+      position:absolute;
+    bottom: 2px;
+  left:20px;
 }
