@@ -375,7 +375,7 @@ ol > h3{
     background-image:url("moon-closeup.png");
   position:relative;
 }
-#big-moon-bg > p{
+#big-moon-bg > h1{
     color:rgb(206, 241, 255);
      font-size: 50px;
     font-family: "Rouge Script", cursive;
@@ -387,4 +387,6 @@ ol > h3{
   margin:0;
   padding:0;
 }
-
+#big-moon-bg > p{
+    
+}
