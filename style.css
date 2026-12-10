@@ -216,6 +216,7 @@ display: inline-block;
     justify-content: center;
     flex-wrap: wrap;
     overflow: visible;
+    margin-bottom:0;
 }
 
 
