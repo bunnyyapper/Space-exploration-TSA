@@ -3,7 +3,7 @@ html{
     
 }
 *{
-    cursor:url("Star.png");
+    cursor:url("rocket.png");
 }
 .section{
     display: flex;
@@ -124,7 +124,6 @@ nav {
   font-size:18px;
 }
 .nav-link{ 
- cursor:url("Star.png");
  color: rgb(205, 149, 255);
 text-decoration: none;
 margin-left:12px;
