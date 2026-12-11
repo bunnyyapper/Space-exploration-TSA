@@ -16,7 +16,7 @@ html{
 }
 
 body{
-     cursor:url("Star.png");
+     cursor:url("Star.png"), auto;
     margin:0;
     background-image:url("night-moon-stars.jpg");
     background-repeat: no-repeat;
