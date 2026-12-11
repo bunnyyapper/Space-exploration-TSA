@@ -1,7 +1,6 @@
 html{
     min-height:100%;
     
-    
 }
 .section{
     display: flex;
@@ -17,6 +16,7 @@ html{
 }
 
 body{
+     cursor:url("Star.png");
     margin:0;
     background-image:url("night-moon-stars.jpg");
     background-repeat: no-repeat;
