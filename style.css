@@ -351,9 +351,12 @@ ol > h3{
 
 .step1>h3{
     color:rgb(202, 237, 255);
-     font-family: "Fascinate", system-ui;
+      font-family: "Geist Pixel", sans-serif;
+  font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
+  font-variation-settings:
+    "ELSH" 0;
   font-size:25px;
 }
 
