@@ -431,10 +431,10 @@ ol > h3{
 .cursor-grid div{
     border-radius: 50%;
     background-color: transparent;
-    transition: background-color 1.2 ease-out;
+    transition: background-color 1.2s ease-out;
     box-shadow: 0 0 0px transparent;
     transform: scale(0.5);
-    transition: all 1.5 ease-out;
+    transition: all 1.5s ease-out;
 }
 .cursor-grid div:hover{
     background-color: #a855f7; 
