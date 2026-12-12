@@ -16,7 +16,7 @@ $(document).ready(function(){  /* runs only after html is loaded */
  // Spawns a glowing trail dot wherever the mouse moves
  $(document).on('mousemove', function(event) {
     let dot = $('<div class="trail-dot"></div>');
-     // Positions the dot at the cursor's exact screen coordinates
+     // Positions the dot at the cursor's exact screen coordinates, .client built in properties
     dot.css({ left: event.clientX, top: event.clientY });
     $('body').append(dot);
     // Removes the dot after the 0.8s fade-out finishes
