@@ -143,7 +143,7 @@ display: inline-block;
 }
 .nav-link:hover,
 .nav-link:focus-visible,
-.nav-link:focus
+.nav-link:focus{
     outline: 2px solid rgb(205, 149, 255);
     outline-offset: 2px;
 }
