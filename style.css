@@ -447,3 +447,8 @@ ol > h3{
     transform: scale(0.7);
     transition-duration: 0s;
 }
+/*button sit above in z index layer 2 so clciks still go throuhg */
+button, a, input {
+    position: relative;
+    z-index: 2; 
+}
