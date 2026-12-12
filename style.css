@@ -432,8 +432,10 @@ ol > h3{
     border-radius: 50%;
     background-color: #e4c7ff;
     box-shadow: 0 0 12px #546da3, 0 0 25px #ec4899;
+    /*prevents trail from blocking mouse clicks*/
     pointer-events: none;
     z-index: 10;
+    /* nudges element back left and upper so it's posotioned by the center*/
     transform: translate(-50%, -50%);
     animation: fadeOut 0.9s ease-out forwards;
 }
