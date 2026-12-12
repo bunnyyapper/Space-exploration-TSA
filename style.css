@@ -3,7 +3,8 @@ html{
     
 }
 *{
-    cursor:url("Star.png");
+    cursor:url("Star.png") 10 5,auto;
+    
 }
 .section{
     display: flex;
