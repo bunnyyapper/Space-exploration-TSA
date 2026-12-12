@@ -13,10 +13,13 @@ $(document).ready(function(){  /* runs only after html is loaded */
   $("#button-letter").hide();
   $("#parent-letter").hide();
  })
+ // Spawns a glowing trail dot wherever the mouse moves
  $(document).on('mousemove', function(event) {
     let dot = $('<div class="trail-dot"></div>');
+     // Positions the dot at the cursor's exact screen coordinates
     dot.css({ left: event.clientX, top: event.clientY });
     $('body').append(dot);
+    // Removes the dot after the 0.8s fade-out finishes
     setTimeout(function() { dot.remove(); }, 800);
 });
 
