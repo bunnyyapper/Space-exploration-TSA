@@ -420,3 +420,27 @@ ol > h3{
   font-variation-settings:
     "ELSH" 0;
 }
+.cursor-grid{
+    position: fixed;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(40, 1fr);
+    grid-template-rows: repeat(25, 1fr);
+    z-index: -1;
+}
+.cursor-grid div{
+    border-radius: 50%;
+    background-color: transparent;
+    transition: background-color 1.2 ease-out;
+    box-shadow: 0 0 0px transparent;
+    transform: scale(0.5)
+    transition: all 1.5 ease-out;
+}
+.cursor-grid div: hover{
+    background-color: #a855f7; 
+    transition-duration: 0s;
+    box-shadow:   0 0 12px #38bdf8,        
+    0 0 25px #ec4899; 
+    transform: scale(1.8)
+    transition-duration: 0s;
+}
