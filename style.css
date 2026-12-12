@@ -437,7 +437,7 @@ ol > h3{
     z-index: 10;
     /* nudges element back left and upper so it's posotioned by the center*/
     transform: translate(-50%, -50%);
-    animation: fadeOut 0.9s ease-out forwards;
+    animation: fadeOut 1s ease-out forwards;
 }
 @keyframes fadeOut {
     to {

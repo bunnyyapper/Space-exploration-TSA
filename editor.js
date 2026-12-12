@@ -20,7 +20,7 @@ $(document).ready(function(){  /* runs only after html is loaded */
     dot.css({ left: event.clientX, top: event.clientY });
     $('body').append(dot);
     // Removes the dot after the 0.8s fade-out finishes
-    setTimeout(function() { dot.remove(); }, 900);
+    setTimeout(function() { dot.remove(); }, 1000);
 });
 
 });
