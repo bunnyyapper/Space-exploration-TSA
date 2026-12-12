@@ -443,7 +443,7 @@ ol > h3{
 .cursor-grid div:hover{
     background-color: #e4c7ff; 
     transition-duration: 0s;
-    box-shadow:   0 0 12px #38bdf8,        
+    box-shadow:   0 0 12px #546da3,        
     0 0 25px #ec4899; 
     transform: scale(0.7);
     transition-duration: 0s;
