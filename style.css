@@ -425,7 +425,7 @@ ol > h3{
 }
 
 .trail-dot{
-    /*measures from top-left of screen what you can see currently, it doesn't mvoe even when scroll*/
+    /*measures from top-left of screen what you can see currently, it doesn't move even when scroll*/
     position:fixed;
      width: 20px;
     height: 20px;
@@ -435,7 +435,7 @@ ol > h3{
     /*prevents trail from blocking mouse clicks*/
     pointer-events: none;
     z-index: 10;
-    /* nudges element back left and upper so it's posotioned by the center*/
+    /* nudges element back left and upper so it's positioned by the center*/
     transform: translate(-50%, -50%);
     animation: fadeOut 1s ease-out forwards;
 }
