@@ -425,6 +425,7 @@ ol > h3{
 }
 
 .trail-dot{
+    /*measures from top-left of screen what you can see currently, it doesn't mvoe even when scroll*/
     position:fixed;
      width: 20px;
     height: 20px;
