@@ -434,7 +434,7 @@ ol > h3{
     background-color: transparent;
     transition: background-color 1.2s ease-out;
     box-shadow: 0 0 0px transparent;
-    transform: scale(0.5);
+    transform: scale(0.99);
     transition: all 1.5s ease-out;
 }
 .cursor-grid div:hover{
