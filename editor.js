@@ -13,7 +13,7 @@ $(document).ready(function(){  /* runs only after html is loaded */
   $("#button-letter").hide();
   $("#parent-letter").hide();
  })
- // Spawns a glowing trail dot wherever the mouse moves
+ // Spawns a glowing trail dot wherever the mouse moves, mousemove is built in event, watches for mouse moving
  $(document).on('mousemove', function(event) {
     let dot = $('<div class="trail-dot"></div>');
      // Positions the dot at the cursor's exact screen coordinates, .client built in properties
