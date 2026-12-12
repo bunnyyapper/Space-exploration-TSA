@@ -433,7 +433,7 @@ ol > h3{
     z-index: 1;
 }
 .cursor-grid div{
-    border-radius: 50%;
+    border-radius: 60%;
     background-color: transparent;
     transition: background-color 1.2s ease-out;
     box-shadow: 0 0 0px transparent;
