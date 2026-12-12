@@ -13,5 +13,12 @@ $(document).ready(function(){  /* runs only after html is loaded */
   $("#button-letter").hide();
   $("#parent-letter").hide();
  })
+ $(document).on('mousemove', function(event) {
+    let dot = $('<div class="trail-dot"></div>');
+    dot.css({ left: event.clientX, top: event.clientY });
+    $('body').append(dot);
+    setTimeout(function() { dot.remove(); }, 800);
+});
+
 });
    

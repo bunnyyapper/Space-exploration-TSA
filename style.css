@@ -423,33 +423,21 @@ ol > h3{
     "ELSH" 0;
 }
 
-/* Partner 2 did this  whole screen covered in circles, when mouse hovers are move the circles are shown*/
-.cursor-grid{
-    position: fixed;
-    inset: 0;
-    display: grid;
-    grid-template-columns: repeat(40, 1fr);
-    grid-template-rows: repeat(25, 1fr);
-    z-index: 1;
+.trail-dot{
+    position:fixed;
+     width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #e4c7ff;
+    box-shadow: 0 0 12px #546da3, 0 0 25px #ec4899;
+    pointer-events: none;
+    z-index: 10;
+    transform: translate(-50%, -50%);
+    animation: fadeOut 0.8s ease-out forwards;
 }
-.cursor-grid div{
-    border-radius: 60%;
-    background-color: transparent;
-    transition: background-color 1.2s ease-out;
-    box-shadow: 0 0 0px transparent;
-    transform: scale(0.99);
-    transition: all 1.5s ease-out;
-}
-.cursor-grid div:hover{
-    background-color: #e4c7ff; 
-    transition-duration: 0s;
-    box-shadow:   0 0 12px #546da3,        
-    0 0 25px #ec4899; 
-    transform: scale(0.7);
-    transition-duration: 0s;
-}
-/*button sit above in z index layer 2 so clciks still go throuhg */
-button, a, input {
-    position: relative;
-    z-index: 2; 
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.2);
+    }
 }
