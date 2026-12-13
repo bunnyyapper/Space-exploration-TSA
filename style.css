@@ -450,3 +450,6 @@ ol > h3{
 .step1list{
     color: white;
 }
+#top{
+    display:flex;
+}
