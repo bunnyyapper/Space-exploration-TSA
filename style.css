@@ -453,6 +453,7 @@ ol > h3{
 #top{
     justify-content: center;
     display:flex;
+    height: 20%;
 
 }
 #BunnyHeader{
