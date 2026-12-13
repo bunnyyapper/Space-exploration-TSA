@@ -451,5 +451,6 @@ ol > h3{
     color: white;
 }
 #top{
+    justify-content: center;
     display:flex;
 }
