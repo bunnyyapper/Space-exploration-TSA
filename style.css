@@ -453,7 +453,7 @@ ol > h3{
 #top{
     justify-content: center;
     display:flex;
-    height: 20%;
+    height: 20vh;
      overflow: hidden;
 
 }
