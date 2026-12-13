@@ -6,6 +6,7 @@ html{
     cursor:url("Star.png") 15 16, auto;
     
 }
+
 .section{
     display: flex;
     justify-content: space-around;
