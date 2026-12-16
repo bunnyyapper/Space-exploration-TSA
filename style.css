@@ -396,10 +396,14 @@ ol > h3{
 .tailstep1{
     position: absolute;
     margin: 0;            
-    font-size: 24px;
+    font-size: 40px;
     bottom: -14px;
     left: 20px;
     color:#e3cdfb;
+    background-color:transparent;
+    width: 3%;
+    height:5%;
+
 
 }
 /*step1*/
