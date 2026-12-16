@@ -381,6 +381,7 @@ ol > h3{
 #step1part1{
     display:flex;
     justify-content: space-between;
+    font-size:20px;
 }
 /*step1*/
 
