@@ -380,8 +380,12 @@ ol > h3{
 }
 #step1part1{
     display:flex;
-    justify-content: space-between;
     font-size:20px;
+}
+#step1part1 > p{
+    width: 15%;
+    background-color:#e3cdfb;
+    border-radius: 40%;
 }
 /*step1*/
 
