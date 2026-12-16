@@ -397,7 +397,7 @@ ol > h3{
 .tailstep1{
     position: absolute;
     margin: 0;            
-    font-size: 45px;
+    font-size: 45px !important; 
     bottom: 60px;
     left: 100px;
     color:#e3cdfb;
