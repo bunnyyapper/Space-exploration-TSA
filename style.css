@@ -345,6 +345,7 @@ ol > h3{
 
 }
 .step1{
+    position:relative;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -386,6 +387,9 @@ ol > h3{
     width: 15%;
     background-color:#e3cdfb;
     border-radius: 40%;
+}
+#step1part1 > #bunnystep1{
+    width:20%;
 }
 /*step1*/
 
