@@ -346,6 +346,7 @@ ol > h3{
 }
 .step1{
     display: flex;
+    flex-direction: column;
     justify-content: center;
     width: 75vw;
      background: linear-gradient(90deg, #3e3b73, rgba(205, 185, 255, 0.831));
@@ -371,6 +372,27 @@ ol > h3{
     width:40%;
     margin-left:20px;
 }
+.step1list{
+    color: white;
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+}
+
+/*step1*/
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #big-moon-bg{
     width:100%;
@@ -446,9 +468,6 @@ ol > h3{
         /*shrinks size down*/
         transform: translate(-50%, -50%) scale(0.2);
     }
-}
-.step1list{
-    color: white;
 }
 
 #top{
