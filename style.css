@@ -393,6 +393,15 @@ ol > h3{
 #step1part1 > #bunnystep1{
     width:20%;
 }
+.tailstep1{
+    position: absolute;
+    margin: 0;            
+    font-size: 24px;
+    bottom: -14px;
+    left: 20px;
+    color:#e3cdfb;
+
+}
 /*step1*/
 
 
