@@ -378,7 +378,10 @@ ol > h3{
     flex-direction:row;
     justify-content: space-between;
 }
-
+#step1part1{
+    display:flex;
+    justify-content: space-between;
+}
 /*step1*/
 
 
