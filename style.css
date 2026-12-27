@@ -206,10 +206,9 @@ display: inline-block;
 .parent-star-list{
       width:50%;
 }
-.img-star-list{
-    width:20%;
+#firstpart-images{
+    width:40%;
 }
-
 .firstpart li{ 
    -webkit-text-stroke: 0.5px rgb(219, 213, 253); 
  -webkit-background-clip: text;
