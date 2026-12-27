@@ -431,13 +431,11 @@ ol > h3{
 .tailstep{
     margin:0;
      margin-left: auto;  
-     margin-right:80px; 
+     margin-right:120px; 
     margin-top: -13px;   
     font-size: 35px !important; 
     color:#e3cdfb;
     background-color:transparent;
-    width:15px;
-    height:15px;
     transform: rotate(40deg);
 }
 /*step1*/
