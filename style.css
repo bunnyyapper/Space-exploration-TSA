@@ -412,6 +412,7 @@ ol > h3{
     justify-content: space-evenly;
 }
 #step1part1 > .textSpeech{
+    margin:0;
     font-size:12px;
     width: 100%; 
     padding:5px;
