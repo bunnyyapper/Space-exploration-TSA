@@ -214,6 +214,7 @@ display: inline-block;
     text-align: center;  
     width:100%;
     height:20%;
+    background-size:contain;
     padding:18px;
 }
 .img-star-list1:hover{
