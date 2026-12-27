@@ -207,6 +207,9 @@ display: inline-block;
 .parent-star-list{
       width:50%;
 }
+.img-star-list{
+    width:20%;
+}
 
 .section li{ 
    -webkit-text-stroke: 0.5px rgb(219, 213, 253); 
