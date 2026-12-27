@@ -418,17 +418,19 @@ ol > h3{
     background-color:#e3cdfb;
     border-radius: 20px;
     text-align:center;
+    align-content: center;
 }
 #step1part1 > #bunnystep1{
     width:15%;
     height:40%;
 }
+.bubble{
+    width:19%;
+}
 .tailstep1{
-    position: absolute;
-    margin: 0;            
+     margin-left: 115px;   
+    margin-bottom: -18px;   
     font-size: 35px !important; 
-    bottom: 79%;
-    left: 82%;
     color:#e3cdfb;
     background-color:transparent;
     width:15px;
