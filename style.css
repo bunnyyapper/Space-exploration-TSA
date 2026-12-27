@@ -216,6 +216,7 @@ display: inline-block;
     width:100%;
     background-size:contain;
     padding:18px;
+    background-repeat: no-repeat;
 }
 .img-star-list1:hover{
     color: white;
