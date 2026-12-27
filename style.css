@@ -404,6 +404,7 @@ ol > h3{
     background-color:transparent;
     width: 5%;
     height:5%;
+    transform: rotate(40deg);
 
 
 }
