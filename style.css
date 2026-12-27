@@ -414,7 +414,7 @@ ol > h3{
 #step1part1 > .textSpeech{
     font-size:12px;
     width: 100%; 
-    height:28%;
+    padding:5px;
     background-color:#e3cdfb;
     border-radius: 20px;
     text-align:center;
