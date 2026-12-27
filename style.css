@@ -212,6 +212,7 @@ display: inline-block;
     color:transparent;
     user-select: none; /* Prevents highlights invisible text */
     text-align: center;  
+    width:100%;
 }
 .img-star-list1:hover{
     color: white;
@@ -516,7 +517,8 @@ ol > h3{
 @keyframes fadeOut {
     to {
         opacity: 0;
-        /*shrinks size down*/
+        /*shrinks size down, would lose the cnetergin translation if don't 
+        add again cuz changing transform by using scale, so have to add translate again*/
         transform: translate(-50%, -50%) scale(0.2);
     }
 }
