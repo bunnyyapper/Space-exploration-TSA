@@ -383,6 +383,7 @@ ol > h3{
   font-style: normal;
   font-variation-settings:
     "ELSH" 0;
+    text-decoration: none;
 }
 #step1part1{
     display:flex;
