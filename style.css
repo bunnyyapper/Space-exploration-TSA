@@ -207,6 +207,7 @@ display: inline-block;
       width:50%;
 }
 .img-star-list1{
+    background-blend-mode: darken;  /* let hover affect background-color tint the photo */
     background-image: url("frozen-ice.jpg");
     background-position: center;
     color:transparent;
