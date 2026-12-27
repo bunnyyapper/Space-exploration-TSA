@@ -411,7 +411,7 @@ ol > h3{
     display:flex;
     justify-content: space-evenly;
 }
-#step1part1 > .textStep1{
+#step1part1 > .textSpeech{
     font-size:12px;
     width: 100%; 
     height:28%;
