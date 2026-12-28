@@ -432,11 +432,12 @@ ol > h3{
     margin:0;
     width:26%;
     height:40%;
+    cursor:pointer;
 }
 #step1bunny-parent{
     display:flex;
     flex-direction: column;
-    cursor:pointer;
+
 
 }
 
