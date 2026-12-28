@@ -413,13 +413,13 @@ ol > h3{
     margin:0;
     height: 50%;
     min-width: 50px; 
-    font-size:12px;
+    font-size:5%;
     width: 70%; 
-    padding:5%;
+    padding:6%;
     background-image: url("speechBubble.png");
     text-align:center;
     align-content: center;
-    background-size:93% 100%;
+    background-size:95% 100%;
     background-position: center;
     background-repeat:no-repeat;
     transform: scaleX(-1); /*flips image horzietanly*/
