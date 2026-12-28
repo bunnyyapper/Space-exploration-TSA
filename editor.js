@@ -22,6 +22,13 @@ $(document).ready(function(){  /* runs only after html is loaded */
     $('body').append(dot);
     setTimeout(function() { dot.remove(); }, 1000);
 });
+const tips = [
+  "Don't forget the extra space snacks! 🍓🚀",
+  "Solar panels go in first so we have power on the Moon! ☀️",
+  "Ice drills will melt Moon ice into drinking water! 🧊",
+  "All packed and ready for Team Supernova liftoff! ✨"
+];
+let i = 0;
 $("#bunnystep1").click(function() {
   $(".textSpeech span").text(tips[i]);
   i = i + 1;
