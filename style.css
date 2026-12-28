@@ -571,6 +571,7 @@ ol > h3{
     border-radius:15px;
     background-image:url("pixelSpace-asteriod.png");
     background-position:center;
+    background-size:contain;
 }
 #platform{
     position:absolute;
