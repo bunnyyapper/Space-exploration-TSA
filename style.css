@@ -583,8 +583,14 @@ ol > h3{
 #start-btn{
     width:20%;
     height:10%;
+     display: block;
+  margin: 15px auto;
 
 }
+
+
+
+
 @media (max-width: 768px) {
   header {
     flex-wrap: wrap;
