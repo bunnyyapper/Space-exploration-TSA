@@ -553,6 +553,7 @@ ol > h3{
 #BunnyHeader{
     height:105%;
     margin-top: -3vh;
+    image-rendering: pixelated; 
     
 }
 .rainbow-text{
