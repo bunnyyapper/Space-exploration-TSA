@@ -360,7 +360,7 @@ ol > h3{
 .parent-main{
     display:flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: center;
     margin: 0 auto;
     width:90%;
 
