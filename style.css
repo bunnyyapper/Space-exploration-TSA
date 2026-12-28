@@ -135,6 +135,7 @@ display: inline-block;
 .nav-link:focus{
     outline: 2px solid rgb(205, 149, 255);
     outline-offset: 2px;
+    cursor: pointer;
 }
 
 .log-credits{ /* parent main */
