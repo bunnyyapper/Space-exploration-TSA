@@ -566,7 +566,7 @@ ol > h3{
 #canvas{
     position: relative;
     width: 85vw;
-    height: 55vh;
+    height: 100vh;
     margin: 0 auto;
     overflow: hidden;
     border-radius:15px;
