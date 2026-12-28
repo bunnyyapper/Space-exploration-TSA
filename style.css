@@ -224,6 +224,7 @@ display: inline-block;
 }
 #firstpart-images{
     width:35%;
+    height:23%;
     display: flex;
     flex-direction: column;
     margin-right:10px;
