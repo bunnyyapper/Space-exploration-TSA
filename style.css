@@ -373,7 +373,7 @@ ol > h3{
     background: linear-gradient(90deg, #3e3b73, rgba(205, 185, 255, 0.831));
     margin: 30px auto;
     opacity: 75%;
-    height:fit-content;
+    height:65%;
     overflow-y: scroll;
 }
 
