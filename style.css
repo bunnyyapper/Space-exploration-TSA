@@ -411,6 +411,10 @@ ol > h3{
     justify-content: space-evenly;
 }
 .textSpeech{
+     font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight:700;
+  font-style: normal;
     margin:0;
     height: 50%;
     font-size:13%;
