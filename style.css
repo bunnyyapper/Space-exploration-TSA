@@ -565,8 +565,8 @@ ol > h3{
 /* game */
 #canvas{
     position: relative;
-    width: 500px;
-    height: 400px;
+    width: 85vw;
+    height: 55vh;
     margin: 0 auto;
     overflow: hidden;
     border-radius:15px;
@@ -580,5 +580,9 @@ ol > h3{
     width: 90px;
     image-rendering: pixelated; 
     pointer-events: none; 
+}
+#start-btn{
+    width:20%;
+
 }
 
