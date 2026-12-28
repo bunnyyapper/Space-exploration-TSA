@@ -571,6 +571,7 @@ ol > h3{
     overflow: hidden;
     border-radius:15px;
     background-image:url("moon-backgound.png.png");
+    background-position:center;
 }
 #platform{
     position:absolute;
@@ -580,3 +581,4 @@ ol > h3{
     image-rendering: pixelated; 
     pointer-events: none; 
 }
+
