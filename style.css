@@ -416,7 +416,9 @@ ol > h3{
     background-image: url("speechBubble.png");
     text-align:center;
     align-content: center;
+    background-size:contain;
 }
+
 #step1part1 > #bunnystep1{
     width:15%;
     height:40%;
