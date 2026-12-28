@@ -1,6 +1,6 @@
 html{
     min-height:100%;
-    
+    overflow-x: hidden;
 }
 *{
     cursor:url("Star.png") 15 16, auto;
