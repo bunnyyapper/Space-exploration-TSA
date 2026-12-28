@@ -219,6 +219,12 @@ display: inline-block;
     background-size:100% 100%;
     padding:18px;
     background-repeat: no-repeat;
+    font-family: "Geist Pixel", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "ELSH" 0;
 }
 .img-star-list1:hover{
     color: white;
