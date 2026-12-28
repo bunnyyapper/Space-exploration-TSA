@@ -576,7 +576,7 @@ ol > h3{
 #platform{
     position:absolute;
     bottom: 15px;
-    left: 200px;
+    left: 700px;
     width: 90px;
     image-rendering: pixelated; 
     pointer-events: none; 
