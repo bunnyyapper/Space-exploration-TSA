@@ -411,7 +411,7 @@ ol > h3{
 }
 .textSpeech{
     height: auto;
-    min-width: 170px; 
+    min-width: 100px; 
     font-size:12px;
     width: 20%; 
     padding:5%;
