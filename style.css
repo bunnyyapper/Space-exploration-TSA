@@ -621,6 +621,7 @@ ol > h3{
 
   .step1list {
     flex-direction: column;
+    width:80%;
   }
 
   #parent-letter {
