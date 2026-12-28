@@ -439,6 +439,7 @@ ol > h3{
     width:40%;
     height:48%;
     cursor:pointer;
+    image-rendering: pixelated; 
 }
 #step1bunny-parent{
     display:flex;
@@ -574,4 +575,5 @@ ol > h3{
     bottom: 15px;
     left: 200px;
     width: 90px;
+    image-rendering: pixelated; 
 }
