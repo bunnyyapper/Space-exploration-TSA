@@ -392,6 +392,9 @@ ol > h3{
 #step1-img{
     width:40%;
 }
+.step1list > li{
+    width:24%;
+}
 .step1list{
     color: white;
     display:flex;
