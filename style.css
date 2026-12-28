@@ -417,10 +417,10 @@ ol > h3{
   font-style: normal;
     margin:0;
     height: 50%;
-    font-size:13%;
+    font-size:15%;
     width: 65%; 
     padding:9%;
-    padding-bottom:11%;
+    padding-bottom:13%;
     background-image: url("speechBubble.png");
     text-align:center;
     align-content: center;
