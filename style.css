@@ -226,6 +226,7 @@ display: inline-block;
     display: flex;
     flex-direction: column;
     margin-right:10px;
+    cursor:pointer;
 }
 .firstpart li{ 
    -webkit-text-stroke: 0.5px rgb(219, 213, 253); 
