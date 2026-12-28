@@ -410,12 +410,10 @@ ol > h3{
     justify-content: space-evenly;
 }
 .textSpeech{
-    margin:0;
     font-size:12px;
     width: 100%; 
     padding:5px;
-    background-color:#e3cdfb;
-    border-radius: 20px;
+    background-image: url("speechBubble.png");
     text-align:center;
     align-content: center;
 }
@@ -423,19 +421,8 @@ ol > h3{
     width:15%;
     height:40%;
 }
-.bubble{
-    width:19%;
-}
-.tailstep{
-    margin:0;
-     margin-left: auto;  
-     margin-right:145px; 
-    margin-top: -14px;   
-    font-size: 30px !important; 
-    color:#e3cdfb;
-    background-color:transparent;
-    transform: rotate(35deg);
-}
+
+
 /*step1*/
 
 
