@@ -570,6 +570,7 @@ ol > h3{
     margin: 0 auto;
     overflow: hidden;
     border-radius:15px;
+    background-image:url("moon-backgound.png.png");
 }
 #platform{
     position:absolute;
