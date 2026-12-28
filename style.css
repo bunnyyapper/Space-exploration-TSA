@@ -586,4 +586,34 @@ ol > h3{
     height:10%;
 
 }
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 8px;
+  }
+
+  h2 {
+    width: 90%;
+    margin-left: 0; 
+  }
+
+  .firstpart, .step1, .log-credits {
+    flex-direction: column !important;
+    width: 92vw;
+    align-items: center;
+  }
+
+  .parent-star-list, #firstpart-images, .credits, .assets {
+    width: 95%;
+  }
+
+  .step1list {
+    flex-direction: column;
+  }
+
+  #parent-letter {
+    width: 90vw; 
+  }
+}
 
