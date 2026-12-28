@@ -576,4 +576,5 @@ ol > h3{
     left: 200px;
     width: 90px;
     image-rendering: pixelated; 
+    pointer-events: none; 
 }
