@@ -362,7 +362,8 @@ ol > h3{
     flex-direction: column;
     justify-content: center;
     margin: 0 auto;
-    width:90%;
+    width:95%;
+    margin-right:10px;
 
 }
 .step1{
