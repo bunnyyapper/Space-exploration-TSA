@@ -413,9 +413,9 @@ ol > h3{
     margin:0;
     height: 50%;
     min-width: 50px; 
-    font-size:5%;
+    font-size:8%;
     width: 70%; 
-    padding:6%;
+    padding:7%;
     background-image: url("speechBubble.png");
     text-align:center;
     align-content: center;
