@@ -20,9 +20,14 @@ $(document).ready(function(){  /* runs only after html is loaded */
      // Positions the dot at the cursor's exact screen coordinates, .client built in properties
     dot.css({ left: event.clientX, top: event.clientY });
     $('body').append(dot);
-    // Removes the dot after the 1 second
     setTimeout(function() { dot.remove(); }, 1000);
 });
-
+$("#bunnystep1").click(function() {
+  $(".textSpeech span").text(tips[i]);
+  i = i + 1;
+  if (i >= tips.length) {
+    i = 0;
+  }
+});
 });
    
