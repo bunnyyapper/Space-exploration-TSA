@@ -364,6 +364,7 @@ ol > h3{
     justify-content: center;
     margin: 0 auto;
     width:90%;
+    align-items: center;
 
 }
 .step1{
