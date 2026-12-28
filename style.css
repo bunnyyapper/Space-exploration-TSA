@@ -570,6 +570,7 @@ ol > h3{
     overflow: hidden;
     border-radius:15px;
     background-image:url("pixelSpace-asteriod.png");
+    image-rendering: pixelated; 
     background-position:center;
     background-size:contain;
 }
