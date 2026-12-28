@@ -437,6 +437,7 @@ ol > h3{
 #step1bunny-parent{
     display:flex;
     flex-direction: column;
+    width: 30%;
 
 
 }
