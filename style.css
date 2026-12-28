@@ -621,6 +621,8 @@ ol > h3{
 
   #parent-letter {
     width: 90vw; 
+    display:flex;
+    justify-content: space-evenly;
   }
 }
 
