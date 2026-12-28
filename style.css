@@ -179,7 +179,7 @@ display: inline-block;
     justify-content: space-around;
     width: 100%;
     background: linear-gradient(135deg,rgba(11, 3, 43, 0.83), rgba(177, 146, 221, 0.773));
-    margin-top: 30px auto;
+    margin-top: 30px;
     opacity: 75%;
     height:fit-content;
     padding:10px;
@@ -420,7 +420,7 @@ ol > h3{
   font-style: normal;
     margin:0;
     height: 50%;
-    font-size:21%;
+    font-size:15px;
     width: 65%; 
     padding:9%;
     padding-bottom:13%;
