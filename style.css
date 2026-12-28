@@ -413,7 +413,7 @@ ol > h3{
     height: auto;
     min-width: 70px; 
     font-size:12px;
-    width: 14%; 
+    width: 17%; 
     padding:2%;
     background-image: url("speechBubble.png");
     text-align:center;
@@ -429,8 +429,8 @@ ol > h3{
 }
 #step1part1 > #bunnystep1{
     margin-top:30px;
-    width:30%;
-    height:50%;
+    width:26%;
+    height:40%;
 }
 
 
