@@ -420,9 +420,8 @@ ol > h3{
     background-size:contain;
     background-position: center;
     background-repeat:no-repeat;
-    transform: scaleX(-1);
+    transform: scaleX(-1); /*flips image horzietanly*/
 }
-
 #step1part1 > #bunnystep1{
     width:15%;
     height:40%;
