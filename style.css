@@ -438,12 +438,12 @@ ol > h3{
 .tailstep{
     margin:0;
      margin-left: auto;  
-     margin-right:140px; 
-    margin-top: -10px;   
-    font-size: 32px !important; 
+     margin-right:145px; 
+    margin-top: -14px;   
+    font-size: 30px !important; 
     color:#e3cdfb;
     background-color:transparent;
-    transform: rotate(36deg);
+    transform: rotate(35deg);
 }
 /*step1*/
 
