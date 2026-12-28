@@ -410,6 +410,7 @@ ol > h3{
     justify-content: space-evenly;
 }
 .textSpeech{
+    margin:0;
     height: auto;
     min-width: 70px; 
     font-size:12px;
