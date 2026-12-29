@@ -615,7 +615,7 @@ ol > h3{
 
   .firstpart, .step1, .log-credits {
     flex-direction: column !important;
-    width: 92vw;
+    width: 95vw;
     align-items: center;
   }
 
