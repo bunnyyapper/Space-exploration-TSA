@@ -583,6 +583,7 @@ ol > h3{
     image-rendering: pixelated; 
     background-position:center;
     background-size:contain;
+    background-repeat: no-repeat;
 }
 #platform{
     position:absolute;
