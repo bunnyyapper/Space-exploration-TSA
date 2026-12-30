@@ -214,7 +214,7 @@ display: inline-block;
     text-align: center;  
     align-items: center;
     width:90%;
-    height:60%;
+    height:80%;
     min-height:80px;
     background-size:100% 100%;
     padding:5px;
@@ -231,7 +231,7 @@ display: inline-block;
   background-color: rgba(0, 0, 0, 0.534);
 }
 #firstpart-images{
-    width:40%;
+    width:27%;
     height:100%;
     display: flex;
     flex-direction: column;
