@@ -251,6 +251,10 @@ display: inline-block;
     color: white;
   background-color: rgba(0, 0, 0, 0.534);
 }
+.img-star-list2:hover{
+    color: rgb(210, 202, 255);
+  background-color: rgba(33, 57, 101, 0.616);
+}
 #firstpart-images{
     width:27%;
     height:100%;
