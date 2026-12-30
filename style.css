@@ -231,7 +231,7 @@ display: inline-block;
   background-color: rgba(0, 0, 0, 0.534);
 }
 #firstpart-images{
-    width:27%;
+    width:40%;
     height:100%;
     display: flex;
     flex-direction: column;
