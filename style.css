@@ -637,6 +637,9 @@ ol > h3{
     flex-direction: column;
     width:90%;
   }
+  .step1list > li{
+    width:100%;
+  }
 
   #parent-letter {
     width: 90vw; 
