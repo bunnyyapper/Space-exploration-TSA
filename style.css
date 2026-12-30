@@ -608,8 +608,9 @@ ol > h3{
 
 }
 
-
-
+b {
+  font-weight: 900; 
+}
 
 @media (max-width: 768px) {
     .nasa-moon{
