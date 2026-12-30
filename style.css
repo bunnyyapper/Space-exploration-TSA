@@ -407,6 +407,7 @@ ol > h3{
 }
 .step1list > li{
     width:24%;
+    margin:5px;
 }
 .step1list{
     color: white;
