@@ -612,6 +612,9 @@ ol > h3{
 
 
 @media (max-width: 768px) {
+    .nasa-moon{
+        height:20%;
+    }
   header {
     flex-wrap: wrap;
     height: auto;
