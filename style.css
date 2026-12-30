@@ -214,6 +214,7 @@ display: inline-block;
     text-align: center;  
     align-items: center;
     width:90%;
+    border-radius: 13px;
     height:80%;
     min-height:130px;
     background-size:100% 100%;
@@ -227,6 +228,7 @@ display: inline-block;
     "ELSH" 0;
 }
 .img-star-list2{
+    border-radius: 13px;
     background-blend-mode: darken;  
     background-image: url("cargo-zero-gravity.png");
     background-position: center;
@@ -254,6 +256,7 @@ display: inline-block;
 .img-star-list2:hover{
     color: rgb(210, 202, 255);
   background-color: rgba(33, 57, 101, 0.616);
+  margin-top:3px;
 }
 #firstpart-images{
     width:27%;
