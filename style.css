@@ -747,6 +747,6 @@ b {
 
 #area-slider{
     height:25%;
-    transform: rotate(-90deg) translate(-50%,-50%);
+    transform: translate(-50%,-50%) rotate(-90deg);
 }
 
