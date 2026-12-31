@@ -36,6 +36,7 @@ $("#bunnystep1").click(function() {
     i = 0;
   }
 });
+// input is built in browser event name works continously every time value chnages
 $("#area-slider").on("input",function (){
 let val=$("#area-slider").val();
 
