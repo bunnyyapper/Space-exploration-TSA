@@ -51,13 +51,13 @@ if (val==='1'){
     "background-color":"#fff067"
   });
   $("#bulb").css({"background-color":"#fff067"})
-  $("#area-text").text("Right along the shadow's edge, temperatures swing hundreds of degrees in just a few steps ")
+  $("#area-text").text("Right along the shadow's edge, temperatures swing hundreds of degrees in just a few steps 🤯")
 }else if(val==='3'){
   $("#liquid").css({height:"100%",
     "background-color":"#ff5638"
   });
   $("#bulb").css({"background-color":"#ff5638"})
-  $("#area-text").text("In direct sunlight, lunar rocks bake hotter than boiling water")
+  $("#area-text").text("In direct sunlight, lunar rocks bake hotter than boiling water 🥵")
 }
 })
 });
