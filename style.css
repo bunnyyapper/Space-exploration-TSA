@@ -731,8 +731,8 @@ b {
     display:flex;
     align-items: flex-end;
     border-style:solid;
-    border-bottom:none;
     border-width: 3px;
+    border-bottom:none;
     z-index: 1;
 }
 
