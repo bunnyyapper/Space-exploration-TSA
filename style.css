@@ -740,7 +740,13 @@ b {
 #area-slider{
     position:absolute;
 }
+#liquid{
+    width:100%;
+    height:25%;
+}
 
-
-
+#area-slider{
+    height:25%;
+    transform: rotate(-90deg) translate(-50%,-50%);
+}
 
