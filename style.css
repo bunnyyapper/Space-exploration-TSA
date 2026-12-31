@@ -733,7 +733,9 @@ b {
     border-style:solid;
     border-bottom:none;
     border-width: 3px;
+    z-index: 1;
 }
+
 #bulb{
     border-radius:50%;
     width:38px;
@@ -744,7 +746,7 @@ b {
     margin-top:-5px;
     background: #b3e8ff;
     position:relative;
-    z-index: 1;
+    
 }
 
 #liquid{
