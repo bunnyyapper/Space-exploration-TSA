@@ -726,10 +726,15 @@ b {
     border-bottom:none;
     display:flex;
     align-items: flex-end;
+    border-style:solid;
 
 }
 #bulb{
     border-radius:50%;
+    width:30px;
+    height:30px;
+    border-color:#d8e8ffce;
+    border-style: solid;
 }
 #area-slider{
     position:absolute;
