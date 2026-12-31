@@ -44,7 +44,7 @@ if (val==='1'){
   $("#liquid").css({height:"15%",
     "background-color":"#7aa6e3"
   });
-  $("#bulb").cass({"background-color":"#7aa6e3"})
+  $("#bulb").css({"background-color":"#7aa6e3"})
 }else if(val==='2'){
   $("#liquid").css({height:"55%",
     "background-color":"#fff067"
