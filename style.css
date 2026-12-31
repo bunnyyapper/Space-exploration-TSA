@@ -752,7 +752,8 @@ b {
 }
 
 #area-slider{
-    height:100px;
+    height:30px;
+    width:100px;
     transform: translate(-50%,-50%) rotate(-90deg);
 }
 
