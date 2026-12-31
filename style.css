@@ -771,7 +771,7 @@ b {
     display:flex;
     flex-direction: column;
 }
-#area-info{
+#area-info, #area-text{
     width: 30px;
     color:#cef9ff;
     font-size:10px;
