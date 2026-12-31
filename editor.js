@@ -36,5 +36,11 @@ $("#bunnystep1").click(function() {
     i = 0;
   }
 });
+let val=$("#area-slider").val();
+
+if (val==='1'){
+  
+}
+
 });
    
