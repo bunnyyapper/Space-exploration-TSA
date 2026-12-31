@@ -39,10 +39,13 @@ $("#bunnystep1").click(function() {
 let val=$("#area-slider").val();
 
 if (val==='1'){
-  $("#liquid").css({height:"25%",
-    "background-color":"#285a9f"
+  $("#liquid").css({height:"15%",
+    "background-color":"#7aa6e3"
   });
-
+  elif(val==='2')
+  $("#liquid").css({height:"55%",
+    "background-color":"#fff067"
+  });
 }
 
 });
