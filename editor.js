@@ -36,21 +36,22 @@ $("#bunnystep1").click(function() {
     i = 0;
   }
 });
+$("#area-slider").on("input",function (){
 let val=$("#area-slider").val();
 
 if (val==='1'){
   $("#liquid").css({height:"15%",
     "background-color":"#7aa6e3"
   });
-  elif(val==='2')
+}else if(val==='2'){
   $("#liquid").css({height:"55%",
     "background-color":"#fff067"
   });
-  elif(val==='3')
+}else if(val==='3'){
   $("#liquid").css({height:"100%",
     "background-color":"#ff5638"
   });
 }
-
+})
 });
    
