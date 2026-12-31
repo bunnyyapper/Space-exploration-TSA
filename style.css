@@ -717,6 +717,11 @@ b {
     align-items: center;
     gap:10px;
 }
+#thermo{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+}
 #tube{
     width:30px;
     height:100px;
