@@ -731,7 +731,7 @@ b {
     display:flex;
     align-items: flex-end;
     border-style:solid;
-    border-width: 3px;
+    border-width: 5px;
     border-bottom:none;
     z-index: 1;
 }
@@ -742,7 +742,7 @@ b {
     height:38px;
     border-color:#d8e8ffce;
     border-style: solid;
-    border-width:3px;
+    border-width:5px;
     margin-top:-7px;
     background: #b3e8ff;
     position:relative;
