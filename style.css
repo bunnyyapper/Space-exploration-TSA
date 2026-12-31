@@ -766,6 +766,7 @@ b {
     top:50%;
     left:50%;
     transform: translate(-50%,-50%) rotate(-90deg);
+    accent-color: #7aa6e3;
 }
 .temp-scale{
     display:flex;

@@ -44,21 +44,24 @@ if (val==='1'){
   $("#liquid").css({height:"15%",
     "background-color":"#285a9f"
   });
-  $("#bulb").css({"background-color":"#285a9f"})
-  $("#area-text").text("In deep lunar shadows, temperatures drop way below freezing 🥶")
+  $("#area-slider").css({"accent-color":"#7aa6e3"});
+  $("#bulb").css({"background-color":"#285a9f"});
+  $("#area-text").text("In deep lunar shadows, temperatures drop way below freezing 🥶");
 }else if(val==='2'){
   $("#liquid").css({height:"55%",
     "background-color":"#fff067"
   });
-  $("#bulb").css({"background-color":"#fff067"})
-  $("#area-text").text("Right along the shadow's edge, temperatures swing hundreds of degrees in just a few steps 🤯")
+  $("#area-slider").css({"accent-color":"#e3bb7a"})
+  $("#bulb").css({"background-color":"#fff067"});
+  $("#area-text").text("Right along the shadow's edge, temperatures swing hundreds of degrees in just a few steps 🤯");
 }else if(val==='3'){
   $("#liquid").css({height:"100%",
     "background-color":"#ff5638"
   });
-  $("#bulb").css({"background-color":"#ff5638"})
-  $("#area-text").text("In direct sunlight, lunar rocks bake hotter than boiling water 🥵")
-}
-})
+  $("#area-slider").css({"accent-color":"#ec2828"});
+  $("#bulb").css({"background-color":"#ff5638"});
+  $("#area-text").text("In direct sunlight, lunar rocks bake hotter than boiling water 🥵");
+};
+});
 });
    
