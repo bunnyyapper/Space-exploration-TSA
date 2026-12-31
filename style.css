@@ -670,63 +670,7 @@ b {
   font-weight: 2000; 
 }
 
-@media (max-width: 768px) {
-    .nasa-moon{
-        height:30%;
-        margin:15px;
-    }
-    
-  header {
-    flex-wrap: wrap;
-    height: auto;
-    gap: 8px;
-  }
-  .textSpeech{
-    font-size:8px;
-}
-  .parent-lunar{
-    display:flex;
-    justify-content: space-between;
-    flex-direction: row;
-}
-.area-info{
-    width: 70%;
-    color:#cef9ff;
-    font-size:10px;
-    
-}
-#area-text{
-    width:100%;
-}
-  h2 {
-    width: 90%;
-    margin-left: 0; 
-  }
 
-  .firstpart, .step1, .log-credits {
-    flex-direction: column !important;
-    width: 95vw;
-    align-items: center;
-  }
-
-  .parent-star-list, #firstpart-images, .credits, .assets {
-    width: 95%;
-  }
-
-  .step1list {
-    flex-direction: column;
-    width:90%;
-  }
-  .step1list > li{
-    width:100%;
-  }
-
-  #parent-letter {
-    width: 90vw; 
-    display:flex;
-    justify-content: space-evenly;
-  }
-}
 .credits, .assets{
     width:100%;
 }
@@ -811,4 +755,62 @@ b {
     flex-direction: column;
     height:100%;
     margin-bottom:10px;
+}
+
+@media (max-width: 768px) {
+    .nasa-moon{
+        height:30%;
+        margin:15px;
+    }
+    
+  header {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 8px;
+  }
+  .textSpeech{
+    font-size:8px;
+}
+  .parent-lunar{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.area-info{
+    width: 70%;
+    color:#cef9ff;
+    font-size:10px;
+    
+}
+#area-text{
+    width:100%;
+}
+  h2 {
+    width: 90%;
+    margin-left: 0; 
+  }
+
+  .firstpart, .step1, .log-credits {
+    flex-direction: column !important;
+    width: 95vw;
+    align-items: center;
+  }
+
+  .parent-star-list, #firstpart-images, .credits, .assets {
+    width: 95%;
+  }
+
+  .step1list {
+    flex-direction: column;
+    width:90%;
+  }
+  .step1list > li{
+    width:100%;
+  }
+
+  #parent-letter {
+    width: 90vw; 
+    display:flex;
+    justify-content: space-evenly;
+  }
 }
