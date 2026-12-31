@@ -757,7 +757,7 @@ b {
     margin-bottom:10px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 760px) {
     .nasa-moon{
         height:30%;
         margin:15px;
