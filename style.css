@@ -743,17 +743,18 @@ b {
     border-width:3px;
     margin-top:-5px;
 }
-#area-slider{
-    position:absolute;
-}
+
 #liquid{
     width:100%;
     height:25%;
 }
 
 #area-slider{
+    position:absolute;
     height:30px;
     width:100px;
+    top:50%;
+    bottom:50%;
     transform: translate(-50%,-50%) rotate(-90deg);
 }
 
