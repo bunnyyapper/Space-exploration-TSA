@@ -645,7 +645,7 @@ b {
 @media (max-width: 768px) {
     .nasa-moon{
         height:30%;
-
+        margin:15px;
     }
   header {
     flex-wrap: wrap;
