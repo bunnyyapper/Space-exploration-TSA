@@ -728,6 +728,9 @@ b {
     justify-content: space-evenly;
   }
 }
+.credits, .assets{
+    width:100%;
+}
 .lunar-card{
     display:flex;
     align-items: center;
