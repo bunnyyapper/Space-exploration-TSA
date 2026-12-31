@@ -735,6 +735,7 @@ b {
     align-items: center;
     flex-direction: row;
     gap:10px;
+    align-items: flex-start;
 }
 #thermo{
     display:flex;
@@ -790,7 +791,8 @@ b {
     display:flex;
     flex-direction: column;
 }
-.area-info, #area-text{
+.area-info{
+    height: 130px;
     width: 120px;
     color:#cef9ff;
     font-size:15px;
