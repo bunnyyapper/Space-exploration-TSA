@@ -771,6 +771,9 @@ b {
     display:flex;
     flex-direction: column;
 }
+#area-info{
+    width: 50px;
+}
 .parent-lunar{
     display:flex;
     justify-content: space-between;
