@@ -665,7 +665,9 @@ ol > h3{
   margin: 15px auto;
 
 }
-
+.textSpeech{
+    font-size:6px;
+}
 b {
   font-weight: 2000; 
 }
