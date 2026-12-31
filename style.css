@@ -689,7 +689,7 @@ b {
     justify-content: space-between;
     flex-direction: row;
 }
-#area-info{
+.area-info{
     width: 70%;
     color:#cef9ff;
     font-size:10px;
@@ -788,7 +788,7 @@ b {
     display:flex;
     flex-direction: column;
 }
-#area-info, #area-text{
+.area-info, #area-text{
     width: 60px;
     color:#cef9ff;
     font-size:10px;
