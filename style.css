@@ -721,6 +721,12 @@ b {
     width:30px;
     height:100px;
     position:relative;
+    border-radius: 10px 10px 0 0;
+    border-color:#d8e8ffce;
+    border-bottom:none;
+    display:flex;
+    align-items: flex-end;
+
 }
 #bulb{
     border-radius:50%;
