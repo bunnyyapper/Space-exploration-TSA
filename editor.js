@@ -54,7 +54,7 @@ if (val==='1'){
   $("#liquid").css({height:"100%",
     "background-color":"#ff5638"
   });
-  $("#bulb").css({"background-color":"#ff5638""})
+  $("#bulb").css({"background-color":"#ff5638"})
 }
 })
 });
