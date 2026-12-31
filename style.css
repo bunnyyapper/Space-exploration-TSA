@@ -712,8 +712,18 @@ b {
     justify-content: space-evenly;
   }
 }
-
-
+.lunar-card{
+    display:flex;
+    align-items: center;
+    gap:10px;
+}
+#tube{
+    width:30px;
+    height:100px;
+}
+#bulb{
+    border-radius:50%;
+}
 
 
 
