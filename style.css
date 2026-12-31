@@ -771,3 +771,8 @@ b {
     display:flex;
     flex-direction: column;
 }
+.parent-lunar{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
