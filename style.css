@@ -789,7 +789,7 @@ b {
     flex-direction: column;
 }
 #area-info, #area-text{
-    width: 50px;
+    width: 60px;
     color:#cef9ff;
     font-size:10px;
     height:30px;
