@@ -665,9 +665,7 @@ ol > h3{
   margin: 15px auto;
 
 }
-.textSpeech{
-    font-size:6px;
-}
+
 b {
   font-weight: 2000; 
 }
@@ -677,11 +675,15 @@ b {
         height:30%;
         margin:15px;
     }
+    
   header {
     flex-wrap: wrap;
     height: auto;
     gap: 8px;
   }
+  .textSpeech{
+    font-size:8px;
+}
   .parent-lunar{
     display:flex;
     justify-content: space-between;
