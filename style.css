@@ -689,7 +689,7 @@ b {
     justify-content: space-between;
     flex-direction: row;
 }
-#area-info, #area-text{
+#area-info{
     width: 60%;
     color:#cef9ff;
     font-size:10px;
