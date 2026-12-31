@@ -773,9 +773,10 @@ b {
     flex-direction: column;
 }
 #area-info, #area-text{
-    width: 30px;
+    width: 50px;
     color:#cef9ff;
     font-size:10px;
+    height:30px;
     
 }
 .parent-lunar{
