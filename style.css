@@ -249,13 +249,41 @@ display: inline-block;
     font-variation-settings:
     "ELSH" 0;
 }
+.img-star-list3{
+    border-radius: 13px;
+    background-blend-mode: darken;  
+    background-image: url("space-moon.png");
+    background-position: center;
+    color:transparent;
+    user-select: none; 
+    text-align: center;  
+    align-items: center;
+    width:80%;
+    height:80%;
+    min-height:130px;
+    background-size:100% 100%;
+    padding:5px;
+    background-repeat: no-repeat;
+    font-family: "Geist Pixel", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "ELSH" 0;
+}
 .img-star-list1:hover{
     color: white;
   background-color: rgba(0, 0, 0, 0.534);
+  margin-top:3px;
 }
 .img-star-list2:hover{
     color: rgb(210, 202, 255);
   background-color: rgba(33, 57, 101, 0.616);
+  margin-top:3px;
+}
+.img-star-list2:hover{
+    color: rgb(167, 220, 238);
+  background-color: rgba(117, 179, 179, 0.616);
   margin-top:3px;
 }
 #firstpart-images{
