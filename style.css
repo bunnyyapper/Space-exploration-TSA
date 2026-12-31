@@ -775,6 +775,9 @@ b {
     display:flex;
     justify-content: space-between;
     flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap:15px;
 }
 .area-info{
     width: 50%;
