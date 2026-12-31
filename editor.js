@@ -42,9 +42,9 @@ let val=$("#area-slider").val();
 
 if (val==='1'){
   $("#liquid").css({height:"15%",
-    "background-color":"#7aa6e3"
+    "background-color":"#285a9f"
   });
-  $("#bulb").css({"background-color":"#7aa6e3"})
+  $("#bulb").css({"background-color":"#285a9f"})
   $("#area-text").text("In deep lunar shadows, temperatures drop way below freezing 🥶")
 }else if(val==='2'){
   $("#liquid").css({height:"55%",
