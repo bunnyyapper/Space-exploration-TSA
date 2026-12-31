@@ -720,11 +720,14 @@ b {
 #tube{
     width:30px;
     height:100px;
+    position:relative;
 }
 #bulb{
     border-radius:50%;
 }
-
+#area-slider{
+    position:absolute;
+}
 
 
 
