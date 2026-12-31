@@ -682,7 +682,18 @@ b {
     height: auto;
     gap: 8px;
   }
-
+  .parent-lunar{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+#area-info, #area-text{
+    width: 60%;
+    color:#cef9ff;
+    font-size:10px;
+    height:50px;
+    
+}
   h2 {
     width: 90%;
     margin-left: 0; 
