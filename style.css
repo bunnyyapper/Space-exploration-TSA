@@ -590,10 +590,13 @@ ol > h3{
 }
 #spot2{
     position:absolute;
+    top:200px;
+    left:80px;
 }
 #spot3{
     position:absolute;
-
+    top:70px;
+    left:400px;
 }
 /*steps*/
 
