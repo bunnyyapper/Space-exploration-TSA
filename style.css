@@ -570,12 +570,15 @@ ol > h3{
 }
 #spot1{
     position:absolute;
+    top:70px;
+    left:30px;
 }
 #spot2{
     position:absolute;
 }
 #spot3{
     position:absolute;
+
 }
 /*steps*/
 
