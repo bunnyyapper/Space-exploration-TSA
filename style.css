@@ -746,7 +746,7 @@ b {
 .temp-scale{
     display:flex;
     flex-direction: column;
-    color:rgb(198, 255, 245);
+    color:rgb(198, 221, 255);
 }
 .area-info{
     height: 130px;
