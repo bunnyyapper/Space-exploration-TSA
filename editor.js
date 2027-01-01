@@ -68,6 +68,8 @@ $(".next1").click(function (){
   $(".step1").hide();
   $(".step2").show();
 })
-
+$("#spot1").click(function(){
+  $("#popup-img").attr("src","")
+})
 });
    
