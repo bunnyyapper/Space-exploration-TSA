@@ -568,6 +568,13 @@ ol > h3{
     min-width:600px;
     background-repeat:no-repeat;
 }
+#step2bunny-parent{
+    display:flex;
+    flex-direction: column;
+    width: 30%;
+
+
+}
 #spot1{
     position:absolute;
     top:70px;
