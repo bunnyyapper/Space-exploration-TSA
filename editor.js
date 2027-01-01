@@ -63,6 +63,7 @@ if (val==='1'){
   $("#area-text").text("In direct sunlight, lunar rocks bake hotter than boiling water 🥵");
 };
 });
+$(".step2").hide();
 $(".next1").click(function (){
   $(".step1").hide();
   $(".step2").show();
