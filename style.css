@@ -817,4 +817,7 @@ b {
     display:flex;
     justify-content: space-evenly;
   }
+  #firstpart-images{
+    width:50%;
+  }
 }
