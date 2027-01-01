@@ -555,7 +555,15 @@ ol > h3{
     min-width:600px;
     background-repeat:no-repeat;
 }
-
+#spot1{
+    position:absolute;
+}
+#spot2{
+    position:absolute;
+}
+#spot3{
+    position:absolute;
+}
 /*steps*/
 
 
