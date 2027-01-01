@@ -624,11 +624,12 @@ ol > h3{
     align-items:center;
     justify-content: center;
     flex-direction: column;
-    height:80%;
+    height:70%;
     font-family: "Caveat", cursive;
   font-optical-sizing: auto;
   font-weight:700;
   font-style: normal;
+  padding:5px;
 
 
     
@@ -636,7 +637,9 @@ ol > h3{
 .button-holder{
     display:flex;
     justify-content: left;
+    width:10%
 }
+
 #popup-img{
     height:150px;
 }
