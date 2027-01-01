@@ -550,6 +550,7 @@ ol > h3{
     background-image:url("moon-base.png");
     min-height:300px;
     background-position: center;
+    background-size:100%;
 }
 
 /*steps*/
