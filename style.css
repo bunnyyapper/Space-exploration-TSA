@@ -534,6 +534,17 @@ ol > h3{
 
 
 }
+.next1{
+    background-color: #8ea6c8;
+     font-family: "Geist Pixel", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "ELSH" 0;
+    list-style-type: none;
+    font-size:10px;
+}
 /*step2*/
 .step2{
     position: relative;
