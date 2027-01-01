@@ -68,5 +68,6 @@ $(".next1").click(function (){
   $(".step1").hide();
   $(".step2").show();
 })
+
 });
    
