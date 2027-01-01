@@ -450,7 +450,7 @@ ol > h3{
     
 }
 
-.step1>h3{
+.step1>.contianerStep1>h3{
     color:rgb(202, 237, 255);
       font-family: "Geist Pixel", sans-serif;
   font-optical-sizing: auto;
