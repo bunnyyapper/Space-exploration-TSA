@@ -69,6 +69,7 @@ $(".next1").click(function (){
   $(".step2").show();
 })
 $(".popup").hide()
+
 $(".close-popup").click(function(){
   $(".popup").hide()
 })
