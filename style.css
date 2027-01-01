@@ -625,6 +625,9 @@ ol > h3{
 #popup-img{
     height:150px;
 }
+.close-popup{
+    cursor: pointer;
+}
 /*steps*/
 
 
