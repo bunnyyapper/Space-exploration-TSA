@@ -614,12 +614,16 @@ ol > h3{
 .popup{
     position:absolute;
     top:50%;
-    left:50%;
+    left:52%;
     transform:translate(-50%,-50%);
     width:80%;
     background:rgba(59, 49, 113, 0.95);
     z-index:5;
+
     
+}
+#popup-img{
+    height:150px;
 }
 /*steps*/
 
