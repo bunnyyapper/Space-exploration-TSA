@@ -629,6 +629,10 @@ ol > h3{
 
     
 }
+.button-holder{
+    display:flex;
+    justify-content: left;
+}
 #popup-img{
     height:150px;
 }
