@@ -547,6 +547,7 @@ ol > h3{
     padding:10px;
 }
 .img-interactive2{
+    position:relative;
     background-image:url("moon-base.png");
     min-height:300px;
     background-position: center;
