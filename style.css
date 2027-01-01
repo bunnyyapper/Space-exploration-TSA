@@ -575,6 +575,13 @@ ol > h3{
 
 
 }
+#step2bunny-parent > #bunnystep2{
+    margin:0;
+    width:40%;
+    height:48%;
+    cursor:pointer;
+    image-rendering: pixelated; 
+}
 #spot1{
     position:absolute;
     top:70px;
