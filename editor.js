@@ -68,6 +68,10 @@ $(".next1").click(function (){
   $(".step1").hide();
   $(".step2").show();
 })
+$(".popup").hide()
+$(".close-popup").click(function(){
+  $(".popup").hide()
+})
 $("#spot1").click(function(){
   $("#popup-img").attr("src","landing-pad.png");
   $("popup-text").text("Rockets kick up tons of sharp moon dust when they land, so we build a flat landing pad away from our base to keep our gear safe");
