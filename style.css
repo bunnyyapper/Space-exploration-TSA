@@ -464,7 +464,7 @@ ol > h3{
 #step1-img{
     width:40%;
 }
-#step1part1 > h3{
+.contianerStep1> h3{
     font-family: "Geist Pixel", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
