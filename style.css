@@ -540,7 +540,7 @@ ol > h3{
     display: flex;
     justify-content: center;
     width:100%;
-    background: linear-gradient(90deg, #3e3b73, rgba(205, 185, 255, 0.831));
+    background: linear-gradient(90deg, #9dd4ed, rgba(200, 186, 255, 0.863));
     margin-top: 30px;
     opacity: 75%;
     height:65%;
