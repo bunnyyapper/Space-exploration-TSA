@@ -548,6 +548,7 @@ ol > h3{
 }
 .img-interactive2{
     background-image:url("moon-base.png");
+    min-height:300px;
 }
 
 /*steps*/
