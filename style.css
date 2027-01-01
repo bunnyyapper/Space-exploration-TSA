@@ -274,20 +274,20 @@ display: inline-block;
 .img-star-list1:hover{
     color: white;
   background-color: rgba(0, 0, 0, 0.534);
-  margin-top:5px;
-  width:83%;
+  margin:5px;
+  width:80%;
 }
 .img-star-list2:hover{
     color: rgb(210, 202, 255);
   background-color: rgba(33, 57, 101, 0.616);
-  margin-top:5px;
-  width: 78%;
+  margin:5px;
+  width: 75%;
 }
 .img-star-list3:hover{
     color: rgb(167, 220, 238);
   background-color: rgba(117, 179, 179, 0.616);
-  margin-top:5px;
-  width: 83%;
+  margin:5px;
+  width: 80%;
 }
 #firstpart-images{
     width:27%;
