@@ -618,6 +618,8 @@ ol > h3{
     transform:translate(-50%,-50%);
     width:80%;
     background:rgba(59, 49, 113, 0.95);
+    z-index:5;
+    
 }
 /*steps*/
 
