@@ -76,7 +76,7 @@ $(".close-popup").click(function(){
 $("#spot1").click(function(){
   $(".popup").show()
   $("#popup-img").attr("src","landing-pad.png");
-  $("popup-text").text("Rockets kick up tons of sharp moon dust when they land, so we build a flat landing pad away from our base to keep our gear safe");
+  $("#popup-text").text("Rockets kick up tons of sharp moon dust when they land, so we build a flat landing pad away from our base to keep our gear safe");
 })
 
 });
