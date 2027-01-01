@@ -464,6 +464,15 @@ ol > h3{
 #step1-img{
     width:40%;
 }
+#step1part1 > h3{
+    font-family: "Geist Pixel", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "ELSH" 0;
+    color:#8ea6c8;
+}
 .step1list > li{
     width:24%;
     margin:5px;
