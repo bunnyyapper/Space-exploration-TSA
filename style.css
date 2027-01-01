@@ -733,7 +733,7 @@ b {
     left:50%;
     transform: translate(-50%,-50%) rotate(-90deg);
     accent-color: #7aa6e3;
-    margin-top:2px;
+    margin-bottom:2px;
 }
 .temp-scale{
     display:flex;
