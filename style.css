@@ -803,7 +803,7 @@ b {
     align-items: center;
   }
 
-  .parent-star-list, #firstpart-images, .credits, .assets {
+  .parent-star-list, .credits, .assets {
     width: 95%;
   }
 
@@ -821,6 +821,9 @@ b {
     justify-content: space-evenly;
   }
   #firstpart-images{
-    width:50%;
+    width:70%;
+  }
+  .img-star-list1,.img-star-list2,.img-star-list3{
+    height: 95%;
   }
 }
