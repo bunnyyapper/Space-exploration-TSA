@@ -794,7 +794,11 @@ ol > h3{
     top:50%;
     left:50%;
     transform: translate(-50%,-50%);
-
+    background-color:#526693;
+    font-family: "Rouge Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+    
 }
 
 /* game*/
