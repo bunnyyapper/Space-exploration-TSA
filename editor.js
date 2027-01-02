@@ -92,7 +92,7 @@ $("#spot3").click(function(){
   $("#popup-img").attr("src","living-dome.png");
   $("#popup-text").text("These pods keep air trapped inside so astronauts can take off their spacesuits, eat, and sleep safely on the Moon!");
   $("#popup-title").text("3. Living Domes!");
-  $("#step2bunny-parent>.textSpeech>span").text("Ice mines used as a source of water!!");
+  $("#step2bunny-parent>.textSpeech>span").text("The pods block space radiation, while keeping them cozy!");
   
 })
 
