@@ -780,11 +780,11 @@ ol > h3{
 #platformer{
     position:absolute;
     bottom: 15px;
-    left: 500px;
+    left: 700px;
     width: 90px;
     image-rendering: pixelated; 
     pointer-events: none; 
-    width: 40%;
+    width: 20%;
 }
 #start-btn{
     width:20%;

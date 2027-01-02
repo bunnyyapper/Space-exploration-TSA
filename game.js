@@ -7,6 +7,7 @@ function game(){
  $(document).keydown(function(e){
     if (e.key == "ArrowLeft"){
         $("#platformer").css("left", "-=25px");
+        console.log(changeX)
     }else if (e.key == "ArrowRight"){
         $("#platformer").css("left", "+=25px");
     }
