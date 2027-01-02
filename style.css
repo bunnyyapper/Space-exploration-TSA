@@ -784,7 +784,7 @@ ol > h3{
     width: 90px;
     image-rendering: pixelated; 
     pointer-events: none; 
-    width:20%;
+    width: 40%;
 }
 #start-btn{
     width:20%;
