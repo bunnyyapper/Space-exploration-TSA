@@ -785,7 +785,7 @@ ol > h3{
     image-rendering: pixelated; 
     pointer-events: none; 
     width: 20%;
-    transition: left 0.5s ease;
+    transition: left 0.7s ease;
 }
 #start-btn{
     width:20%;

@@ -10,10 +10,10 @@ function game(){
  $(document).keydown(function(e){
     let currentPosition = $("#platformer").position().left;
     if (e.key == "ArrowLeft" && currentPosition > 0 ){
-        $("#platformer").css("left", "-=60px");
+        $("#platformer").css("left", "-=80px");
         /* checks if platformerright edge stays within the width of canvas, position from the left edge plus platformer width stays inside width*/
     }else if (e.key == "ArrowRight" && currentPosition + $("#platformer").width() < $("#canvas").width() ){
-        $("#platformer").css("left", "+=60px");
+        $("#platformer").css("left", "+=80px");
     }
  });
  const supplies= [
