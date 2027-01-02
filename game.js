@@ -8,7 +8,7 @@ function game(){
     let currentPosition = $("#platformer").position().left;
     if (e.key == "ArrowLeft" and currentPosition > 0 ){
         $("#platformer").css("left", "-=25px");
-    }else if (e.key == "ArrowRight" and currentPosition > 900 ){
+    }else if (e.key == "ArrowRight" and currentPosition < 900 ){
         $("#platformer").css("left", "+=25px");
     }
  })
