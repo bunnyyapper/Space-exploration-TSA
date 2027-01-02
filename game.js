@@ -11,7 +11,8 @@ function game(){
     let currentPosition = $("#platformer").position().left;
     if (e.key == "ArrowLeft" && currentPosition > 0 ){
         $("#platformer").css("left", "-=60px");
-    }else if (e.key == "ArrowRight" && currentPosition < 850 ){
+        /* checks if platformerright edge stays within the width of canvas, position from the left edge plus platformer width stays inside width*/
+    }else if (e.key == "ArrowRight" && currentPosition + $("#platformer").width() < $("#canvas").width() ){
         $("#platformer").css("left", "+=60px");
     }
  });
