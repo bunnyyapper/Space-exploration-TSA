@@ -80,6 +80,13 @@ $("#spot1").click(function(){
   $("#popup-title").text("1. Landing Pad!")
   $("#step2bunny-parent>.textSpeech").text("The landing pad for our ships!!")
 })
+$("#spot2").click(function(){
+  $(".popup").show()
+  $("#popup-img").attr("src","ice-mine.png");
+  $("#popup-text").text("Our digging rovers scoop up icy Moon dirt and turn it into fresh water for the whole base");
+  $("#popup-title").text("2. Ice Mines!")
+  $("#step2bunny-parent>.textSpeech").text("Ice mines used as a source of water!!")
+})
 
 
 });
