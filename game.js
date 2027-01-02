@@ -5,10 +5,11 @@ $("#start-btn").click(function(){
 });
 function game(){
  $(document).keydown(function(e){
-    if e.key == "ArrowLeft":
+    if (e.key == "ArrowLeft"){
         $("platformer").css("left", "-=25px");
-    else if e.key == "ArrowRight":
+    }else if (e.key == "ArrowRight"){
         $("platformer").css("left", "+=25px");
+    }
  })
 
 
