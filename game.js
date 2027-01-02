@@ -16,9 +16,9 @@ function game(){
     }
  });
  const supplies= [
-    "💧"
-    "🔋"
-    "🍱"
+    "💧",
+    "🔋",
+    "🍱",
     "💨"
  ];
 
