@@ -766,7 +766,7 @@ ol > h3{
 /* game */
 #canvas{
     position: relative;
-    width: 80vw;
+    width: 85vw;
     height: 80vh;
     margin: 0 auto;
     overflow: hidden;
