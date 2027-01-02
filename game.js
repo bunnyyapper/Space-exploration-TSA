@@ -11,7 +11,7 @@ function game(){
     let currentPosition = $("#platformer").position().left;
     if (e.key == "ArrowLeft" && currentPosition > 0 ){
         $("#platformer").css("left", "-=30px");
-    }else if (e.key == "ArrowRight" && currentPosition < 900 ){
+    }else if (e.key == "ArrowRight" && currentPosition < 850 ){
         $("#platformer").css("left", "+=30px");
     }
  });
