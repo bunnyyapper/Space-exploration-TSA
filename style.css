@@ -638,7 +638,10 @@ ol > h3{
 .button-holder{
     display:flex;
     justify-content: left;
-    width:100%
+    width:100;
+    position:absolute;
+    top:10px;
+    left:10px;
 }
 
 #popup-img{
@@ -646,6 +649,10 @@ ol > h3{
 }
 .close-popup{
     cursor: pointer;
+}
+.textSpeech span {
+  display: inline-block;
+  transform: scaleX(-1); 
 }
 /*steps*/
 
