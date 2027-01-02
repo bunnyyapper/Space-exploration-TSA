@@ -1,7 +1,7 @@
-alert("JS LOADED")
+console.log("JS LOADED");
 $(document).ready(function(){  /* runs only after html is loaded */
     $("#start-btn").click(function(){
-        alert("clicked")
+        console.log("clicked");
         $(this).hide();
         game();
 });
