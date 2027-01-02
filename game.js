@@ -1,7 +1,7 @@
 $(document).ready(function(){  /* runs only after html is loaded */
-$("#start-btn").click(function(){
-    $(this).hide();
-    game();
+    $("#start-btn").click(function(){
+        $(this).hide();
+        game();
 });
 function game(){
  $(document).keydown(function(e){
