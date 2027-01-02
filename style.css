@@ -777,6 +777,12 @@ ol > h3{
     background-size:contain;
     background-repeat: no-repeat;
 }
+#time{
+    position:absolute;
+    top:10px;
+    left:50%;
+    transform: translateX("-50%");
+}
 #platformer{
     position:absolute;
     bottom: 5%;
