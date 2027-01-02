@@ -15,7 +15,9 @@ function game(){
         $("#platformer").css("left", "+=50px");
     }
  });
-
+ const = [
+    ""
+ ]
 
 
 }
