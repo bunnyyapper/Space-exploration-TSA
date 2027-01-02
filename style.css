@@ -782,6 +782,8 @@ ol > h3{
     top:10px;
     left:50%;
     transform: translateX("-50%");
+    display:block;
+    width:100%;
 }
 #platformer{
     position:absolute;
