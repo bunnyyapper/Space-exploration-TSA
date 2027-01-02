@@ -650,10 +650,7 @@ ol > h3{
 .close-popup{
     cursor: pointer;
 }
-.textSpeech span {
-  display: inline-block;
-  transform: scaleX(-1); 
-}
+
 /*steps*/
 
 
