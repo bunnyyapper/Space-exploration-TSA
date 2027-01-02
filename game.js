@@ -1,6 +1,6 @@
 $(document).ready(function(){  /* runs only after html is loaded */
 $("#start-btn").click(function(){
-        $(this).hide();
+    $(this).hide();
     game();
 });
 function game(){
