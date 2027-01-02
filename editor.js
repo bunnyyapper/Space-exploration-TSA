@@ -78,24 +78,21 @@ $("#spot1").click(function(){
   $("#popup-img").attr("src","landing-pad.png");
   $("#popup-text").text("Rockets kick up tons of sharp moon dust when they land, so we build a flat landing pad away from our base to keep our gear safe");
   $("#popup-title").text("1. Landing Pad!");
-  $("#step2bunny-parent>.textSpeech").text("The landing pad for our ships!!");
-  $("#step2bunny-parent>.textSpeech>span").css("transform","scaleX(-1)");
+  $("#step2bunny-parent>.textSpeech >span").text("The landing pad for our ships!!");
 })
 $("#spot2").click(function(){
   $(".popup").show()
   $("#popup-img").attr("src","ice-mine.png");
   $("#popup-text").text("Our digging rovers scoop up icy Moon dirt and turn it into fresh water for the whole base");
   $("#popup-title").text("2. Ice Mines!");
-  $("#step2bunny-parent>.textSpeech").text("Ice mines used as a source of water!!");
-   $("#step2bunny-parent>.textSpeech>span").css("transform","scaleX(-1)");
+  $("#step2bunny-parent>.textSpeech>span").text("Ice mines used as a source of water!!");
 })
 $("#spot3").click(function(){
   $(".popup").show()
   $("#popup-img").attr("src","living-dome.png");
   $("#popup-text").text("These pods keep air trapped inside so astronauts can take off their spacesuits, eat, and sleep safely on the Moon!");
   $("#popup-title").text("3. Living Domes!");
-   $("#step2bunny-parent>.textSpeech>span").css("transform","scaleX(-1)");
-  $("#step2bunny-parent>.textSpeech").text("Ice mines used as a source of water!!");
+  $("#step2bunny-parent>.textSpeech>span").text("Ice mines used as a source of water!!");
   
 })
 
