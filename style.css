@@ -939,6 +939,8 @@ b {
   }
   .step2{
     width:100%;
+    flex-direction: column;
+    justify-content: center;
   }
   #parent-letter {
     width: 90vw; 
