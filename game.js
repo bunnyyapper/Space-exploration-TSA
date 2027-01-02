@@ -15,8 +15,11 @@ function game(){
         $("#platformer").css("left", "+=50px");
     }
  });
- const = [
-    ""
+ const supplies= [
+    "💧"
+    "🔋"
+    "🍱"
+    "💨"
  ]
 
 
