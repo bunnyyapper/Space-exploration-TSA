@@ -10,9 +10,9 @@ function game(){
  $(document).keydown(function(e){
     let currentPosition = $("#platformer").position().left;
     if (e.key == "ArrowLeft" && currentPosition > 0 ){
-        $("#platformer").css("left", "-=30px");
+        $("#platformer").css("left", "-=40px");
     }else if (e.key == "ArrowRight" && currentPosition < 850 ){
-        $("#platformer").css("left", "+=30px");
+        $("#platformer").css("left", "+=40px");
     }
  });
 
