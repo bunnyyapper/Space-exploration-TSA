@@ -637,7 +637,7 @@ ol > h3{
 .button-holder{
     display:flex;
     justify-content: left;
-    width:10%
+    width:100%
 }
 
 #popup-img{
