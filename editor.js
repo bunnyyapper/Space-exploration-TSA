@@ -87,7 +87,7 @@ $("#spot2").click(function(){
   $("#popup-text").text("Our digging rovers scoop up icy Moon dirt and turn it into fresh water for the whole base");
   $("#popup-title").text("2. Ice Mines!")
   $("#step2bunny-parent>.textSpeech").text("Ice mines used as a source of water!!")
-    $("#step2bunny-parent>.textSpeech").css({"transform":"scaleX(-1)"})
+  $("#step2bunny-parent>.textSpeech").css({"transform":"scaleX(-1)"})
 })
 
 
