@@ -4,6 +4,7 @@ $(document).ready(function(){  /* runs only after html is loaded */
         game();
 });
 function game(){
+ /* gets info about the keydown event */
  $(document).keydown(function(e){
     let currentPosition = $("#platformer").position().left;
     if (e.key == "ArrowLeft" and currentPosition > 0 ){
