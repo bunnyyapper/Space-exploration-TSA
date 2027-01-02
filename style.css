@@ -780,7 +780,7 @@ ol > h3{
 #platformer{
     position:absolute;
     bottom: 15px;
-    left: -50%;
+    left: 50%;
     width: 90px;
     image-rendering: pixelated; 
     pointer-events: none; 
