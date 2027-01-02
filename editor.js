@@ -78,7 +78,9 @@ $("#spot1").click(function(){
   $("#popup-img").attr("src","landing-pad.png");
   $("#popup-text").text("Rockets kick up tons of sharp moon dust when they land, so we build a flat landing pad away from our base to keep our gear safe");
   $("#popup-title").text("1. Landing Pad!")
+  $("#step2bunny-parent>.textSpeech").text("The landing pad for our ships!!")
 })
+
 
 });
    

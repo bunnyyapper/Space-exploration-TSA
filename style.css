@@ -934,7 +934,9 @@ b {
   .step1list > li{
     width:100%;
   }
-
+  .step2{
+    width:100%;
+  }
   #parent-letter {
     width: 90vw; 
     display:flex;
