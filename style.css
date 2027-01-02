@@ -946,7 +946,8 @@ b {
     width:100%;
     flex-direction: column;
     justify-content:space-evenly;
-    align-items:center
+    align-items:center;
+    margin:0;
   }
   #parent-letter {
     width: 90vw; 
